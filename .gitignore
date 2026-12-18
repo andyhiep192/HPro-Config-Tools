@@ -1,0 +1,14 @@
+out/
+build/
+.gradle/
+*.syso
+*.apk
+*.exe
+*.p12
+*.jks
+*.keystore
+*.idsig
+local.properties
+.env*
+*.pem
+__pycache__/
